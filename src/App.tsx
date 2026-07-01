@@ -14,7 +14,6 @@ export interface NewsItem {
 
 export default function App() {
   const [news, setNews] = useState<NewsItem[]>([]);
-  const [live, setLive] = useState(true);
 
   useEffect(() => {
     const fetchNews = async () => {
